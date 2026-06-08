@@ -1,0 +1,25 @@
+{
+  "short_name": "État des Lieux",
+  "name": "État des Lieux Immobilier",
+  "description": "Application professionnelle d'état des lieux",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0f172a",
+  "background_color": "#f1f5f9",
+  "lang": "fr"
+}
